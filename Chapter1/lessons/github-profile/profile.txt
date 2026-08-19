@@ -1,6 +1,6 @@
-Name:
-Grade:
-Favorite Programming Language:
-Favorite Thing About Computer Science:
-Something I Am Good At:
-Something I Want To Learn:
+Name: Adith Bhartur
+Grade: 10th
+Favorite Programming Language: Python
+Favorite Thing About Computer Science: Coding
+Something I Am Good At: Basic programming
+Something I Want To Learn: How to code Java
